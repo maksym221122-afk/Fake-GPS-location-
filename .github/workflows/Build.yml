@@ -1,0 +1,11 @@
+.github/workflows/build.jml
+name: android build
+on:
+push:
+  branches: [main]
+jobs:
+  build:
+    runs_on: unbutu-latest
+  steps:
+    _ name: Checkout
+    uses:actions/checkout@4
